@@ -16,7 +16,9 @@ __pycache__/
 # Operating System & IDE
 .DS_Store
 Thumbs.db
-.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
 .idea/
 
 # Large Datasets (> 30MB externalized to cloud storage)
